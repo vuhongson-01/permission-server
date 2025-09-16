@@ -1,0 +1,32 @@
+[{
+  "_id": {
+    "$oid": "689f4ddaf7fba5e3c1e21d48"
+  },
+  "code": "agency_cskh",
+  "name": "Chăm sóc khách hàng",
+  "label": "CSKH"
+},
+{
+  "_id": {
+    "$oid": "689f4ddaf7fba5e3c1e21d49"
+  },
+  "code": "agency_warehouse",
+  "name": "Kho Fulfillment",
+  "label": "Kho"
+},
+{
+  "_id": {
+    "$oid": "689f4ddaf7fba5e3c1e21d4a"
+  },
+  "code": "agency_operation",
+  "name": "Vận hành",
+  "label": "Vận hành"
+},
+{
+  "_id": {
+    "$oid": "689f4ddaf7fba5e3c1e21d4b"
+  },
+  "code": "agency_finance",
+  "name": "Kế toán",
+  "label": "Kế toán"
+}]

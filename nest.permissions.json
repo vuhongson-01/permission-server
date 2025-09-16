@@ -1,0 +1,3146 @@
+[
+  {
+    "_id": {
+      "$oid": "689ee32da0d965f5fe2d4001"
+    },
+    "name": "Quản lý sàn",
+    "code": "category_product_store_service",
+    "list_apis": [],
+    "parent_id": null,
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee32da0d965f5fe2d4002"
+    },
+    "name": "E - Marketing",
+    "code": "category_marketing_service",
+    "list_apis": [],
+    "parent_id": null,
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee32da0d965f5fe2d4003"
+    },
+    "name": "Chương trình khuyến mãi",
+    "code": "category_warning_price_service",
+    "list_apis": [],
+    "parent_id": null,
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee32da0d965f5fe2d4004"
+    },
+    "name": "Quản lý khung ảnh mẫu",
+    "code": "category_frame_image__service",
+    "list_apis": [],
+    "parent_id": null,
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee32da0d965f5fe2d4005"
+    },
+    "name": "Chăm sóc khách hàng",
+    "code": "category_customer_service",
+    "list_apis": [],
+    "parent_id": null,
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee32da0d965f5fe2d4006"
+    },
+    "name": "Quản lý đơn hàng",
+    "code": "category_order_service",
+    "list_apis": [],
+    "parent_id": null,
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee32da0d965f5fe2d4007"
+    },
+    "name": "Bán tại điểm",
+    "code": "category_order_pos",
+    "list_apis": [],
+    "parent_id": null,
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee32da0d965f5fe2d4008"
+    },
+    "name": "Quản lý kho",
+    "code": "category_product_service",
+    "list_apis": [],
+    "parent_id": null,
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee32da0d965f5fe2d4009"
+    },
+    "name": "Phân tích",
+    "code": "category_report",
+    "list_apis": [],
+    "parent_id": null,
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee32da0d965f5fe2d400a"
+    },
+    "name": "Tài chính",
+    "code": "category_finance_service",
+    "list_apis": [],
+    "parent_id": null,
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee32da0d965f5fe2d400b"
+    },
+    "name": "Cài đặt",
+    "code": "category_setting_service",
+    "list_apis": [],
+    "parent_id": null,
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee32da0d965f5fe2d400c"
+    },
+    "name": "Đối soát dữ liệu tự động",
+    "code": "auto_reconciliation_service",
+    "list_apis": [],
+    "parent_id": null,
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee6d1a0d965f5fe2d400e"
+    },
+    "name": "Thêm mới sản phẩm sàn",
+    "code": "group_product_store_create",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee32da0d965f5fe2d4001"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee6d1a0d965f5fe2d400f"
+    },
+    "name": "Lưu nháp trên UpS",
+    "code": "group_product_store_list_draft",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee32da0d965f5fe2d4001"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4010"
+    },
+    "name": "Chi tiết sản phẩm lưu nháp",
+    "code": "group_product_store_draft_detail",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee32da0d965f5fe2d4001"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4011"
+    },
+    "name": "Lịch sử đẩy tồn",
+    "code": "group_product_store_stock_tracking",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee32da0d965f5fe2d4001"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4012"
+    },
+    "name": "Danh sách sản phẩm sàn",
+    "code": "group_product_store_list",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee32da0d965f5fe2d4001"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4013"
+    },
+    "name": "Cập nhật sản phẩm sàn",
+    "code": "group_product_store_detail",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee32da0d965f5fe2d4001"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4014"
+    },
+    "name": "Liên kết",
+    "code": "group_product_connect",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee32da0d965f5fe2d4001"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4015"
+    },
+    "name": "Quản lý đồng bộ",
+    "code": "group_product_store_sync",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee32da0d965f5fe2d4001"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4016"
+    },
+    "name": "Chương trình khuyến mãi",
+    "code": "group_marketing_campaign",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee32da0d965f5fe2d4002"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4017"
+    },
+    "name": "Cảnh báo giá",
+    "code": "group_warning_price",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee32da0d965f5fe2d4003"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4018"
+    },
+    "name": "Quản lý khung ảnh sản phẩm",
+    "code": "group_frame_image",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee32da0d965f5fe2d4004"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4019"
+    },
+    "name": "Cài đặt trả lời đánh giá",
+    "code": "group_customer_config_rate",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee32da0d965f5fe2d4005"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee6d1a0d965f5fe2d401a"
+    },
+    "name": "Thông tin khách hàng",
+    "code": "group_customer_info",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee32da0d965f5fe2d4005"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee6d1a0d965f5fe2d401b"
+    },
+    "name": "Trò chuyện",
+    "code": "group_customer_chat",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee32da0d965f5fe2d4005"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee6d1a0d965f5fe2d401c"
+    },
+    "name": "Chi tiết đơn",
+    "code": "group_order_detail",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee32da0d965f5fe2d4006"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee6d1a0d965f5fe2d401d"
+    },
+    "name": "Sửa đơn từ sàn",
+    "code": "group_order_edit_order_from_web",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee32da0d965f5fe2d4006"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee6d1a0d965f5fe2d401e"
+    },
+    "name": "Xử lý hàng loạt",
+    "code": "group_order_multiple",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee32da0d965f5fe2d4006"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee6d1a0d965f5fe2d401f"
+    },
+    "name": "Lịch sử",
+    "code": "group_order_list_history",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee32da0d965f5fe2d4006"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4020"
+    },
+    "name": "Danh sách đơn",
+    "code": "group_order_list",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee32da0d965f5fe2d4006"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4021"
+    },
+    "name": "Xử lý trả hàng",
+    "code": "group_order_refund",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee32da0d965f5fe2d4006"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4022"
+    },
+    "name": "Trả hàng/Hoàn tiền",
+    "code": "group_order_return",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee32da0d965f5fe2d4006"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4023"
+    },
+    "name": "Quét đơn hàng",
+    "code": "group_order_scan",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee32da0d965f5fe2d4006"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4024"
+    },
+    "name": "Duyệt đơn",
+    "code": "group_order_approved",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee32da0d965f5fe2d4006"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4025"
+    },
+    "name": "Đơn của tôi",
+    "code": "group_order_sales_person",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee32da0d965f5fe2d4006"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4026"
+    },
+    "name": "Xử lý theo danh sách",
+    "code": "order_session_pickup",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee32da0d965f5fe2d4006"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4027"
+    },
+    "name": "Phiên bàn giao",
+    "code": "order_session_handover",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee32da0d965f5fe2d4006"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4028"
+    },
+    "name": "Quy tắc tặng quà",
+    "code": "order_gift_giving_rule",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee32da0d965f5fe2d4006"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4029"
+    },
+    "name": "Bán tại điểm",
+    "code": "group_order_pos",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee32da0d965f5fe2d4007"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee6d1a0d965f5fe2d402a"
+    },
+    "name": "Kiểm kho",
+    "code": "group_product_inventory",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee32da0d965f5fe2d4008"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee6d1a0d965f5fe2d402b"
+    },
+    "name": "Danh sách sản phẩm kho",
+    "code": "group_product_list",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee32da0d965f5fe2d4008"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee6d1a0d965f5fe2d402c"
+    },
+    "name": "Chi tiết sản phẩm kho",
+    "code": "group_product_detail",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee32da0d965f5fe2d4008"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee6d1a0d965f5fe2d402d"
+    },
+    "name": "Tồn kho",
+    "code": "group_product_reserve",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee32da0d965f5fe2d4008"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee6d1a0d965f5fe2d402e"
+    },
+    "name": "Lịch sử thay đổi tồn",
+    "code": "group_warehouse_bill_history",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee32da0d965f5fe2d4008"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee6d1a0d965f5fe2d402f"
+    },
+    "name": "Xuất nhập kho",
+    "code": "group_warehouse_bill",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee32da0d965f5fe2d4008"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4030"
+    },
+    "name": "Đặt hàng",
+    "code": "group_po_bill",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee32da0d965f5fe2d4008"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4031"
+    },
+    "name": "Chuyển kho",
+    "code": "group_warehouse_routing",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee32da0d965f5fe2d4008"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4032"
+    },
+    "name": "Danh sách kho",
+    "code": "group_warehouse_list",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee32da0d965f5fe2d4008"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4033"
+    },
+    "name": "Danh mục sản phẩm kho",
+    "code": "group_warehouse_category",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee32da0d965f5fe2d4008"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4034"
+    },
+    "name": "Quản lý hạn sử dụng",
+    "code": "group_warehouse_expire",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee32da0d965f5fe2d4008"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4035"
+    },
+    "name": "Báo cáo điều hành",
+    "code": "group_report",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee32da0d965f5fe2d4009"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4036"
+    },
+    "name": "Chi phí",
+    "code": "group_finance_cost",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee32da0d965f5fe2d400a"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4037"
+    },
+    "name": "Bán hàng",
+    "code": "group_finance_sell",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee32da0d965f5fe2d400a"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4038"
+    },
+    "name": "Giá vốn và VAT",
+    "code": "group_finance_cost_vat",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee32da0d965f5fe2d400a"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4039"
+    },
+    "name": "Đối soát",
+    "code": "group_finance_settlement",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee32da0d965f5fe2d400a"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee6d1a0d965f5fe2d403a"
+    },
+    "name": "Giao dịch về ví",
+    "code": "group_finance_money_to_wallet",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee32da0d965f5fe2d400a"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee6d1a0d965f5fe2d403b"
+    },
+    "name": "Báo cáo kinh doanh",
+    "code": "group_trading_report",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee32da0d965f5fe2d400a"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee6d1a0d965f5fe2d403c"
+    },
+    "name": "Quản lý gian hàng",
+    "code": "group_setting_channel_list",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee32da0d965f5fe2d400b"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee6d1a0d965f5fe2d403d"
+    },
+    "name": "Xử lý tồn đa kênh",
+    "code": "group_setting_sync_warehouse",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee32da0d965f5fe2d400b"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee6d1a0d965f5fe2d403e"
+    },
+    "name": "Cài đặt tài chính",
+    "code": "group_setting_finance",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee32da0d965f5fe2d400b"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee6d1a0d965f5fe2d403f"
+    },
+    "name": "Cấu hình trạng thái HH",
+    "code": "group_setting_product_status",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee32da0d965f5fe2d400b"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4040"
+    },
+    "name": "Kết nối mở rộng",
+    "code": "group_setting_third_party",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee32da0d965f5fe2d400b"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4041"
+    },
+    "name": "Cấu hình vận chuyển",
+    "code": "group_setting_shipping_configuration",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee32da0d965f5fe2d400b"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4042"
+    },
+    "name": "Đối soát dữ liệu tự động",
+    "code": "auto_reconciliation",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee32da0d965f5fe2d400c"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4043"
+    },
+    "name": "Thêm mới sản phẩm sàn",
+    "code": "product_store_create",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d400e"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4044"
+    },
+    "name": "Xem danh sách lưu nháp trên UpS",
+    "code": "product_store_list_draft_view",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d400f"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4045"
+    },
+    "name": "Xem chi tiết sản phẩm lưu nháp",
+    "code": "product_store_draft_detail",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4010"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4046"
+    },
+    "name": "Cập nhật sản phẩm lưu nháp",
+    "code": "product_store_draft_edit",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4010"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4047"
+    },
+    "name": "Các thao tác thuộc màn lưu nháp",
+    "code": "product_store_list_draft_action",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d400f"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4048"
+    },
+    "name": "Lịch sử đẩy tồn",
+    "code": "product_store_stock_view",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4011"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4049"
+    },
+    "name": "Xóa lịch sử",
+    "code": "product_store_stock_delete",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4011"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d404a"
+    },
+    "name": "Xem danh sách sản phẩm sàn",
+    "code": "product_store_view",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4012"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d404b"
+    },
+    "name": "Xem chi tiết sản phẩm sàn",
+    "code": "product_store_detail",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4013"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d404c"
+    },
+    "name": "Cập nhật sản phẩm sàn",
+    "code": "product_store_edit",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4013"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d404d"
+    },
+    "name": "Sao chép sản phẩm",
+    "code": "product_store_clone",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4012"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d404e"
+    },
+    "name": "Xóa sản phẩm sàn",
+    "code": "product_store_remove",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4012"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d404f"
+    },
+    "name": "Các thao tác thuộc màn danh sách",
+    "code": "product_store_action",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4012"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4050"
+    },
+    "name": "Tạo sản phẩm kho từ sàn",
+    "code": "product_store_create_sme_product",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4012"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4051"
+    },
+    "name": "Liên kết sản phẩm",
+    "code": "product_store_connect",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4014"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4052"
+    },
+    "name": "Liên kết hàng hóa",
+    "code": "product_store_variant_connect",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4014"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4053"
+    },
+    "name": "Xem liên kết",
+    "code": "product_store_connect_view",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4014"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4054"
+    },
+    "name": "Xem danh sách quản lý",
+    "code": "product_store_sync_view",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4015"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4055"
+    },
+    "name": "Đồng bộ",
+    "code": "product_store_sync_up",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4015"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4056"
+    },
+    "name": "Danh sách chương trình khuyến mại",
+    "code": "marketing_list_view",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4016"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4057"
+    },
+    "name": "Thao tác chương trình",
+    "code": "marketing_list_update",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4016"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4058"
+    },
+    "name": "Duyệt chương trình",
+    "code": "marketing_list_approved",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4016"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4059"
+    },
+    "name": "Xem cảnh báo",
+    "code": "warning_price_view",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4017"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d405a"
+    },
+    "name": "Thiết lập gian hàng",
+    "code": "warning_price_config",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4017"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d405b"
+    },
+    "name": "Cập nhật giá cuối",
+    "code": "warning_price_update_final_price",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4017"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d405c"
+    },
+    "name": "Chỉnh sửa khung ảnh sản phẩm",
+    "code": "frame_image_edit",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4018"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d405d"
+    },
+    "name": "Danh sách khung ảnh",
+    "code": "frame_image_view",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4018"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d405e"
+    },
+    "name": "Các thao tác màn danh sách khung ảnh",
+    "code": "frame_image_action",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4018"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d405f"
+    },
+    "name": "Thêm khung ảnh sản phẩm",
+    "code": "frame_schedule_create",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4018"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4060"
+    },
+    "name": "Lập lịch áp khung",
+    "code": "frame_schedule_view",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4018"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4061"
+    },
+    "name": "Các thao tác lịch áp khung",
+    "code": "frame_schedule_action",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4018"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4062"
+    },
+    "name": "Thêm/Cập nhật mẫu đánh giá",
+    "code": "customer_service_auto_reply_rating",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4019"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4063"
+    },
+    "name": "Cài đặt đánh giá tự động",
+    "code": "customer_service_auto_reply_rating_setting",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4019"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4064"
+    },
+    "name": "Xem danh sách khách hàng",
+    "code": "customer_service_customer_info_view",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d401a"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4065"
+    },
+    "name": "Cập nhật thông tin khách hàng",
+    "code": "customer_service_customer_info_update",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d401a"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4066"
+    },
+    "name": "Thêm khách hàng",
+    "code": "customer_service_customer_info_create",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d401a"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4067"
+    },
+    "name": "Xuất file khách hàng",
+    "code": "customer_service_customer_info_export",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d401a"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4068"
+    },
+    "name": "Xem danh sách trò chuyện",
+    "code": "customer_service_chat",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d401b"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4069"
+    },
+    "name": "Cập nhật tag hàng loạt",
+    "code": "customer_service_customer_tags_update",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d401a"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d406a"
+    },
+    "name": "Xem danh sách đánh giá (bao gồm Tải lại)",
+    "code": "customer_service_rating_view",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d401a"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d406b"
+    },
+    "name": "Trả lời đánh giá",
+    "code": "customer_service_rating_update",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d401a"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d406c"
+    },
+    "name": "Xem thông tin khách hàng",
+    "code": "customer_service_show_user_info",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d401a"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d406d"
+    },
+    "name": "Các thao tác ở màn danh sách trò chuyện",
+    "code": "customer_service_chat_action",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d401b"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d406e"
+    },
+    "name": "Thêm mới tag",
+    "code": "customer_service_chat_label_create",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d401b"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d406f"
+    },
+    "name": "Cài đặt tin nhắn nhanh",
+    "code": "customer_service_chat_setting",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d401b"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4070"
+    },
+    "name": "Báo cáo",
+    "code": "customer_service_chat_report",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d401b"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4071"
+    },
+    "name": "Xem danh sách gian hàng kết nối",
+    "code": "customer_service_chat_store_connect",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d401b"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4072"
+    },
+    "name": "Thêm gian hàng chat",
+    "code": "customer_service_chat_store_create",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d401b"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4073"
+    },
+    "name": "Cấu hình lời nhắc tự động",
+    "code": "customer_service_remider_setting",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d401b"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4074"
+    },
+    "name": "Xem chi tiết đơn hàng",
+    "code": "order_detail_view",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d401c"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4075"
+    },
+    "name": "Thêm quà tặng",
+    "code": "order_detail_add_gift",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d401c"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4076"
+    },
+    "name": "Liên kết đơn hàng với sản phẩm kho",
+    "code": "order_detail_product_connect_to_order",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d401c"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4077"
+    },
+    "name": "Đẩy lại đơn (đối với gian dùng fulfillment Provider)",
+    "code": "order_detail_provider_outbound_recreate",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d401c"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4078"
+    },
+    "name": "Hủy OR",
+    "code": "order_detail_provider_outbound_cancel",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d401c"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4079"
+    },
+    "name": "Sửa kho vật lý",
+    "code": "order_detail_change_warehouse",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d401c"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d407a"
+    },
+    "name": "Điều phối đơn hàng",
+    "code": "order_detail_auto_select_sme_warehouse",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d401c"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d407b"
+    },
+    "name": "Đẩy đơn sang ĐVVC",
+    "code": "order_detail_create_logistic_order",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d401c"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d407c"
+    },
+    "name": "Sửa đơn",
+    "code": "order_detail_edit_order",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d401c"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d407d"
+    },
+    "name": "Đổi hạn sử dụng",
+    "code": "order_detail_update_expiry",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d401c"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d407e"
+    },
+    "name": "Thêm, xoá tag",
+    "code": "order_detail_add_tag",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d401c"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d407f"
+    },
+    "name": "Sửa đơn từ sàn",
+    "code": "order_detail_edit_order_view",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d401d"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4080"
+    },
+    "name": "Xem danh sách đơn xử lý hàng loạt",
+    "code": "order_list_batch_view",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d401e"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4081"
+    },
+    "name": "Chuẩn bị hàng hàng loạt",
+    "code": "order_list_batch_order_prepare_multiple",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d401e"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4082"
+    },
+    "name": "In các loại phiếu hàng loạt",
+    "code": "order_list_batch_ticket_print_multiple",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d401e"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4083"
+    },
+    "name": "Xử lý tồn hàng loạt",
+    "code": "order_list_batch_retry_package_multiple",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d401e"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4084"
+    },
+    "name": "Sẵn sàng giao hàng loạt",
+    "code": "order_list_batch_ready_to_ship_multiple",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d401e"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4085"
+    },
+    "name": "Xuất kiện hàng hàng loạt",
+    "code": "order_list_batch_export_package_multiple",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d401e"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4086"
+    },
+    "name": "Tải thông tin lấy hàng hàng loạt",
+    "code": "order_list_batch_reload_shipment",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d401e"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4087"
+    },
+    "name": "Lịch sử",
+    "code": "order_list_history_view",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d401f"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4088"
+    },
+    "name": "Xem danh sách đơn hàng (Bao gồm cả quyền tải lại đơn hàng)",
+    "code": "order_list_view_reload",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4020"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4089"
+    },
+    "name": "Xuất đơn hàng",
+    "code": "order_list_order_export",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4020"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d408a"
+    },
+    "name": "Thao tác Chuẩn bị hàng",
+    "code": "order_list_order_prepare",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4020"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d408b"
+    },
+    "name": "Thao tác Sẵn sàng giao",
+    "code": "order_list_order_ready_to_ship",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4020"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d408c"
+    },
+    "name": "Thêm ghi chú người bán",
+    "code": "order_list_order_update_note",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4020"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d408d"
+    },
+    "name": "In các loại phiếu",
+    "code": "order_list_order_print_ticket",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4020"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d408e"
+    },
+    "name": "Tạo đơn sau bán hàng",
+    "code": "order_list_after_sale_order",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4020"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d408f"
+    },
+    "name": "Hủy đơn thủ công",
+    "code": "order_list_order_cancel",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4020"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4090"
+    },
+    "name": "Giao hàng",
+    "code": "order_list_order_ship",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4020"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4091"
+    },
+    "name": "Thao tác Tìm lại tài xế",
+    "code": "order_list_order_retry_ship",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4020"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4092"
+    },
+    "name": "Xác nhận hủy",
+    "code": "order_list_order_handle_cancel",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4020"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4093"
+    },
+    "name": "Tải thông tin lấy hàng",
+    "code": "order_list_order_reload_shipment",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4020"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4094"
+    },
+    "name": "Đẩy lại đơn",
+    "code": "order_list_retry_warehouse",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4020"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4095"
+    },
+    "name": "Tự động liên kết đơn",
+    "code": "order_list_auto_link",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4020"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4096"
+    },
+    "name": "Duyệt đơn",
+    "code": "order_list_approve_order",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4020"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4097"
+    },
+    "name": "Sửa đơn",
+    "code": "order_list_edit_order",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4020"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4098"
+    },
+    "name": "Đẩy đơn sang ĐVVC",
+    "code": "order_list_create_logistic_order",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4020"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4099"
+    },
+    "name": "Thêm, xoá tag",
+    "code": "order_list_add_tag",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4020"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d409a"
+    },
+    "name": "Xác nhận xử lý",
+    "code": "order_list_process_warning_not_packed",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4020"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d409b"
+    },
+    "name": "Xem danh sách xử lý trả hàng (Bao gồm tải lại)",
+    "code": "refund_order_list_view",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4021"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d409c"
+    },
+    "name": "Xem chi tiết trả hàng",
+    "code": "refund_order_detail_view",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4021"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d409d"
+    },
+    "name": "Xử lý trả hàng",
+    "code": "refund_order_import_warehouse",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4021"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d409e"
+    },
+    "name": "Xuất file đơn trả hàng",
+    "code": "refund_order_export_file",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4021"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d409f"
+    },
+    "name": "Xem danh sách đơn trả hàng/Hoàn tiền",
+    "code": "order_return_list_view",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4022"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40a0"
+    },
+    "name": "Bổ sung nguyên nhân",
+    "code": "order_return_list_add_note",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4022"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40a1"
+    },
+    "name": "Xuất file trả hàng hoàn tiền",
+    "code": "order_return_list_export_order",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4022"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40a2"
+    },
+    "name": "Quét giao hàng",
+    "code": "order_scan_delivery_view",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4023"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40a3"
+    },
+    "name": "Quét đóng gói",
+    "code": "order_scan_packing_view",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4023"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40a4"
+    },
+    "name": "Duyệt đơn",
+    "code": "order_approved",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4024"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40a5"
+    },
+    "name": "Xem danh sách",
+    "code": "order_sales_person_list_view",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4025"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40a6"
+    },
+    "name": "Tạo đơn thủ công",
+    "code": "order_sales_person_create_manual",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4025"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40a7"
+    },
+    "name": "Xuất file đơn của tôi",
+    "code": "order_sales_person_export_file",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4025"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40a8"
+    },
+    "name": "Xem chi tiết đơn của tôi",
+    "code": "order_sales_person_order_detail_view",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4025"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40a9"
+    },
+    "name": "Hủy đơn",
+    "code": "order_sales_person_order_cancel",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4025"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40aa"
+    },
+    "name": "Thêm ghi chú",
+    "code": "order_sales_person_order_add_note",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4025"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40ab"
+    },
+    "name": "Xem danh sách xử lý",
+    "code": "order_session_pickup_view",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4026"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40ac"
+    },
+    "name": "Tạo danh sách xử lý",
+    "code": "order_session_pickup_create",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4026"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40ad"
+    },
+    "name": "Thao tác với danh sách xử lý",
+    "code": "order_session_pickup_actions",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4026"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40ae"
+    },
+    "name": "Xem danh sách phiên bàn giao",
+    "code": "order_session_handover_view",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4027"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40af"
+    },
+    "name": "Tạo phiên giao",
+    "code": "order_session_handover_create",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4027"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40b0"
+    },
+    "name": "Thao tác với phiên giao",
+    "code": "order_session_handover_actions",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4027"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40b1"
+    },
+    "name": "Tạo phiên nhận",
+    "code": "order_session_received_create",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4027"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40b2"
+    },
+    "name": "Thao tác với phiên nhận",
+    "code": "order_session_received_actions",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4027"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40b3"
+    },
+    "name": "Thao tác với quy tắc tặng quà",
+    "code": "order_gift_giving_rule_actions",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4028"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40b4"
+    },
+    "name": "Xem quy tắc tặng quà",
+    "code": "order_gift_giving_rule_view",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4028"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40b5"
+    },
+    "name": "Bán tại điểm",
+    "code": "order_pos",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4029"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40b6"
+    },
+    "name": "Xem danh sách phiếu kiểm kho",
+    "code": "product_inventory_view",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d402a"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40b7"
+    },
+    "name": "Thao tác kiểm kho",
+    "code": "product_inventory_action",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d402a"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40b8"
+    },
+    "name": "Xem chi tiết phiếu kiếm kho",
+    "code": "product_inventory_detail",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d402a"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40b9"
+    },
+    "name": "Duyệt phiếu kiếm kho",
+    "code": "product_inventory_approve",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d402a"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40ba"
+    },
+    "name": "Xem danh sách sản phẩm kho",
+    "code": "product_list_view",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d402b"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40bb"
+    },
+    "name": "Tạo sản phẩm sàn từ sản phẩm kho",
+    "code": "product_create_store_product",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d402b"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40bc"
+    },
+    "name": "Các thao tác sản phẩm kho",
+    "code": "product_action",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d402b"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40bd"
+    },
+    "name": "Xem chi tiết sản phẩm kho",
+    "code": "product_detail",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d402c"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40be"
+    },
+    "name": "Thêm sản phẩm kho",
+    "code": "product_new",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d402b"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40bf"
+    },
+    "name": "Cập nhật sản phẩm kho",
+    "code": "product_edit",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d402b"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40c0"
+    },
+    "name": "Chi tiết phiếu dự trữ",
+    "code": "product_reserve_detail",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d402d"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40c1"
+    },
+    "name": "Kết thúc phiếu dự trữ",
+    "code": "product_reserve_finish",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d402d"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40c2"
+    },
+    "name": "Danh sách phiếu dự trữ",
+    "code": "product_reserve_view",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d402d"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40c3"
+    },
+    "name": "Các thao tác phiếu dự trữ",
+    "code": "product_reserve_action",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d402d"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40c4"
+    },
+    "name": "Xem danh sách tồn kho",
+    "code": "product_stock_view",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d402d"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40c5"
+    },
+    "name": "Xem chi tiết sản phẩm phân loại",
+    "code": "product_stock_detail",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d402d"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40c6"
+    },
+    "name": "Cập nhật chi tiết sản phẩm phân loại",
+    "code": "product_stock_update_detail",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d402d"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40c7"
+    },
+    "name": "Xuất file tồn kho - Lịch sử xuất file",
+    "code": "product_stock_export",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d402d"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40c8"
+    },
+    "name": "Cập nhật cảnh báo tồn",
+    "code": "product_stock_warning_update",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d402d"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40c9"
+    },
+    "name": "Cập nhật giá",
+    "code": "product_stock_price_update",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d402d"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40ca"
+    },
+    "name": "Đẩy tồn",
+    "code": "product_stock_inventory_update",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d402d"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40cb"
+    },
+    "name": "In mã vạch",
+    "code": "product_print_barcode",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d402d"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40cc"
+    },
+    "name": "Xem danh sách thay đổi",
+    "code": "warehouse_bill_history_view",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d402e"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40cd"
+    },
+    "name": "Xuất file",
+    "code": "warehouse_bill_history_export",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d402e"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40ce"
+    },
+    "name": "Xem phiếu xuất nhập kho",
+    "code": "warehouse_bill_view",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d402f"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40cf"
+    },
+    "name": "Thao tác với phiếu xuất kho",
+    "code": "warehouse_bill_out_action",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d402f"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40d0"
+    },
+    "name": "Tạo phiếu nhập kho",
+    "code": "warehouse_bill_in_create",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d402f"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40d1"
+    },
+    "name": "Các thao tác phiếu nhập kho",
+    "code": "warehouse_bill_in_action",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d402f"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40d2"
+    },
+    "name": "Duyệt phiếu nhập kho",
+    "code": "warehouse_bill_in_approve",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d402f"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40d3"
+    },
+    "name": "Hoãn nhập kho",
+    "code": "warehouse_bill_in_cancel",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d402f"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40d4"
+    },
+    "name": "Nhập kho",
+    "code": "warehouse_bill_in_confirm",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d402f"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40d5"
+    },
+    "name": "Xem danh sách Đơn đẩy sang KiotViet",
+    "code": "warehouse_bill_view_kiotviet",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d402f"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40d6"
+    },
+    "name": "Các thao tác liên quan đến đẩy đơn sang KiotViet",
+    "code": "warehouse_bill_action_kiotviet",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d402f"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40d7"
+    },
+    "name": "Xem danh sách phiếu đặt hàng",
+    "code": "po_bill_view",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4030"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40d8"
+    },
+    "name": "Xem chi tiết phiếu đặt hàng",
+    "code": "po_bill_detail",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4030"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40d9"
+    },
+    "name": "Duyệt phiếu đặt hàng",
+    "code": "po_bill_approve",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4030"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40da"
+    },
+    "name": "Thêm/Tạo phiếu đặt hàng",
+    "code": "po_bill_actions",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4030"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40db"
+    },
+    "name": "Thêm/Tạo phiếu chuyển kho",
+    "code": "warehouse_routing_create",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4031"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40dc"
+    },
+    "name": "Duyệt/Hủy phiếu chuyển kho",
+    "code": "warehouse_routing_action",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4031"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40dd"
+    },
+    "name": "Xem danh sách phiếu chuyển kho",
+    "code": "warehouse_routing_view",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4031"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40de"
+    },
+    "name": "Xem chi tiết phiếu chuyển kho",
+    "code": "warehouse_routing_detail",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4031"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40df"
+    },
+    "name": "Xem danh sách kho",
+    "code": "warehouse_view",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4032"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40e0"
+    },
+    "name": "Thêm/Cập nhật danh sách kho",
+    "code": "warehouse_action",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4032"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40e1"
+    },
+    "name": "Xem danh mục sản phẩm",
+    "code": "warehouse_category_view",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4033"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40e2"
+    },
+    "name": "Thêm/Cập nhật/Xóa danh mục sản phẩm",
+    "code": "warehouse_category_action",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4033"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40e3"
+    },
+    "name": "Danh sách quản lý hạn sử dụng",
+    "code": "warehouse_expire",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4034"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40e4"
+    },
+    "name": "Xem báo cáo vận hành",
+    "code": "report",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4035"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40e5"
+    },
+    "name": "Theo dõi báo cáo fulfillment",
+    "code": "report_fulfillment",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4035"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40e6"
+    },
+    "name": "Xem báo cáo điều hành",
+    "code": "report_management",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4035"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40e7"
+    },
+    "name": "Các thao tác báo cáo điều hành",
+    "code": "report_management_action",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4035"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40e8"
+    },
+    "name": "Cấu hình báo cáo điều hành",
+    "code": "report_management_config",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4035"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40e9"
+    },
+    "name": "Xem danh sách chi phí",
+    "code": "finance_cost_period_view",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4036"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40ea"
+    },
+    "name": "Thêm /Cập nhật/Sao chép chi phí",
+    "code": "finance_cost_period_crud",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4036"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40eb"
+    },
+    "name": "Xem chi tiết đơn bán hàng",
+    "code": "finance_detail_order_view",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4037"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40ec"
+    },
+    "name": "Xem danh sách bán hàng",
+    "code": "finance_order_manage_view",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4037"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40ed"
+    },
+    "name": "Xuất hoá đơn",
+    "code": "finance_order_manage_export",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4037"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40ee"
+    },
+    "name": "Cập nhật thông tin khách hàng",
+    "code": "finance_order_update_customer",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4037"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40ef"
+    },
+    "name": "Xem và thao tác về giá vốn tại màn đơn bán hàng",
+    "code": "finance_order_cost_price_process",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4037"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40f0"
+    },
+    "name": "Màn danh sách - Cập nhật VAT",
+    "code": "finance_order_vat_rate_reload",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4037"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40f1"
+    },
+    "name": "Hoá đơn đối tác",
+    "code": "finance_partner_invoice",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4037"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40f2"
+    },
+    "name": "Xem danh sách Giá vốn",
+    "code": "finance_cost_price_manage_view",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4038"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40f3"
+    },
+    "name": "Sửa giá và VAT",
+    "code": "finance_update_price_vat",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4038"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40f4"
+    },
+    "name": "Danh sách đối soát",
+    "code": "finance_settlement_order_view",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4039"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40f5"
+    },
+    "name": "Xuất file",
+    "code": "finance_settlement_order_export",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4039"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40f6"
+    },
+    "name": "Nhập file đối soát",
+    "code": "finance_settlement_order_import",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4039"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40f7"
+    },
+    "name": "Quyết toán đối soát đơn thủ công",
+    "code": "finance_settlement_order_confirm",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4039"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40f8"
+    },
+    "name": "Xử lý đối soát bất thường",
+    "code": "finance_dialog_process",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4039"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40f9"
+    },
+    "name": "Xem/Xuất file giao dịch",
+    "code": "finance_money_to_wallet",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d403a"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40fa"
+    },
+    "name": "Báo cáo kinh doanh",
+    "code": "finance_trading_report_view",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d403b"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40fb"
+    },
+    "name": "Xuất file báo cáo kinh doanh",
+    "code": "finance_trading_report_export",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d403b"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40fc"
+    },
+    "name": "Danh sách quản lý gian hàng",
+    "code": "setting_channel_view",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d403c"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40fd"
+    },
+    "name": "Các thao tác trong màn quản lý gian hàng",
+    "code": "setting_channel_action",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d403c"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40fe"
+    },
+    "name": "Các thao tác trong màn chi tiết gian hàng",
+    "code": "setting_channel_detail",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d403c"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d40ff"
+    },
+    "name": "Danh sách xử lý tồn đã kênh",
+    "code": "setting_sync_warehouse_view",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d403d"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4100"
+    },
+    "name": "Các thao tác trong màn xử lý tồn đa kênh",
+    "code": "setting_sync_warehouse_action",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d403d"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4101"
+    },
+    "name": "Cài đặt tài chính",
+    "code": "setting_finance_view",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d403e"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4102"
+    },
+    "name": "Cập nhật cài đặt tài chính",
+    "code": "setting_finance_action",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d403e"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4103"
+    },
+    "name": "Cấu hình trạng thái hàng hóa",
+    "code": "setting_product_status_view",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d403f"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4104"
+    },
+    "name": "Cập nhật cấu hình trạng thái hàng hóa",
+    "code": "setting_product_status_action",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d403f"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4105"
+    },
+    "name": "Danh sách kết nối mở rộng",
+    "code": "setting_third_party_view",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4040"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4106"
+    },
+    "name": "Các thao tác trong màn danh sách kết nối mở rộng",
+    "code": "setting_third_party_action",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4040"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4107"
+    },
+    "name": "Thông tin cấu hình vận chuyển",
+    "code": "group_setting_shipping_configuration_view",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4041"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4108"
+    },
+    "name": "Các thao tác trong màn cấu hình vận chuyển",
+    "code": "group_setting_shipping_configuration_action",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4041"
+    },
+    "list_agency": []
+  },
+  {
+    "_id": {
+      "$oid": "689ee96aa0d965f5fe2d4109"
+    },
+    "name": "Đối soát dữ liệu tự động",
+    "code": "auto_reconciliation_view",
+    "list_apis": [],
+    "parent_id": {
+      "$oid": "689ee6d1a0d965f5fe2d4042"
+    },
+    "list_agency": []
+  }
+]
